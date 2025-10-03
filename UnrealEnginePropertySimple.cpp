@@ -176,10 +176,6 @@ public:
         }
     }
 };
-
-// ----------------------
-// Forward declaration
-// ----------------------
 class FClassProperty : public FProperty {
 public:
     std::string* ClassNamePtr;   // Name of the class
@@ -275,3 +271,4 @@ int main() {
 
     return 0;
 }
+
